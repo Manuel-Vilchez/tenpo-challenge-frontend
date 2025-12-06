@@ -1,0 +1,49 @@
+.tx-list {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.tx-list__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.3rem;
+  color: #111827;
+}
+
+.tx-list__empty {
+  margin: 0.5rem 0 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.tx-list__table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tx-list__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tx-list__table thead {
+  background-color: #f3f4f6;
+}
+
+.tx-list__table th,
+.tx-list__table td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tx-list__table th {
+  font-weight: 600;
+  color: #374151;
+}
+
+.tx-list__table tbody tr:hover {
+  background-color: #f9fafb;
+}
